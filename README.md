@@ -1,3 +1,5 @@
+
+
 # hyprchoosy
 
 <strong>Smart browser router for Hyprland</strong>
@@ -232,7 +234,7 @@ See [DEBUG.md](DEBUG.md) for details on using debug logging to troubleshoot rout
 ### Testing
 
 ```bash
-cargo test
+cargo test --all-features
 ```
 
 ### Local release build
